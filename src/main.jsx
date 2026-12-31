@@ -7,7 +7,7 @@ function App() {
     <main className="page">
       <section className="card">
         <div className="status"><span className="dot" /> Static site is running</div>
-        <h1>Hello, User! 👋</h1>
+        <h1>Hello, Users! 👋</h1>
         <p className="intro">
           This is a simple React website deployed with Azure Static Web Apps.
         </p>
